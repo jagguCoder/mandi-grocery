@@ -3,3 +3,7 @@ atlas/
 .env.local
 atlas/checkpoints/
 node_modules
+node_modules/
+.next/
+.env
+atlas/

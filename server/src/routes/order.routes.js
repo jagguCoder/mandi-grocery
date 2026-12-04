@@ -57,4 +57,20 @@ router.patch('/:id/status', async (req, res, next) => {
   }
 });
 
+// PATCH /api/orders/:id/status (Admin action)
+router.patch('/:id/status', async (req, res, next) => {
+  try {
+    const { status } = req.body;
+    const order = await Order.findByIdAndUpdate(
+      req.params.id,
+      { status },
+      { new: true }
+    );
+    if (!order) return res.status(404).json({ success: false, error: 'Order not found' });
+    res.json({ success: true, data: order });
+  } catch (err) {
+    next(err);
+  }
+});
+
 export default router;
