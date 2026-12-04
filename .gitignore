@@ -7,3 +7,8 @@ node_modules/
 .next/
 .env
 atlas/
+node_modules/
+.next/
+.env
+.env.local
+atlas/
