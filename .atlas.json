@@ -1,0 +1,13 @@
+{
+  "mode": "single",
+  "project": "mandi-grocery",
+  "verify_cmd": "npm run build",
+  "rules": [
+    "Use --skeleton before requesting files > 200 lines",
+    "Output surgical SEARCH/REPLACE blocks in ONE bash command targeting atlas/PATCH.md"
+  ],
+  "ignore": [
+    "legacy",
+    "tmp"
+  ]
+}

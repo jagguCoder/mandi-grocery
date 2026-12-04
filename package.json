@@ -1,0 +1,15 @@
+{
+  "name": "mandi-grocery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mandi-price driven quick-commerce grocery storefront",
+  "workspaces": ["server", "client", "admin"],
+  "scripts": {
+    "dev": "concurrently -n server,client,admin -c blue,green,magenta \"npm run dev -w server\" \"npm run dev -w client\" \"npm run dev -w admin\"",
+    "build": "npm run build -w client && npm run build -w admin",
+    "start:server": "npm run start -w server",
+    "seed": "npm run seed -w server"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "devDependencies": { "concurrently": "^9.1.0" }
+}

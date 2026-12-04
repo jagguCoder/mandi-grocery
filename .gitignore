@@ -1,0 +1,5 @@
+atlas/
+.env
+.env.local
+atlas/checkpoints/
+node_modules
